@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:43:15+00:00",
+  "updatedAt": "2026-12-07T18:58:30+00:00",
   "retailerStatus": {
     "hj": "ok",
     "hp": "manual",
@@ -16,7 +16,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/48-pieauguso-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -31,7 +31,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -62,7 +62,7 @@
         "FIT 3"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-senior/d1502757",
       "status": "VERIFIED",
       "stale": false,
@@ -94,7 +94,7 @@
           "size": "9"
         },
         {
-          "stock": 9,
+          "stock": 10,
           "fit": "FIT 1",
           "size": "9.5"
         },
@@ -235,7 +235,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/241-pusaudzu-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -250,7 +250,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -276,7 +276,7 @@
         "FIT 3"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-intermediate/d1502758",
       "status": "VERIFIED",
       "stale": false,
@@ -288,7 +288,7 @@
           "size": "5"
         },
         {
-          "stock": 5,
+          "stock": 4,
           "fit": "FIT 1",
           "size": "5.5"
         },
@@ -368,7 +368,7 @@
         "EE"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/junioru-hokeja-slidas/5528-19875-bauer-vapor-fly40-junioru-hokeja-slidas#/98-platums-ee/3211-slidu_izmers-15",
       "status": "VERIFIED",
       "stale": false,
@@ -384,7 +384,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas/slidas-junioriem",
       "status": "NOT_TRACKED",
       "stale": false
@@ -409,7 +409,7 @@
         "EE"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-junior/d1502759",
       "status": "VERIFIED",
       "stale": false,
@@ -487,7 +487,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/51-bernu-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -502,7 +502,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas/slidas-berniem",
       "status": "NOT_TRACKED",
       "stale": false
@@ -530,7 +530,7 @@
         "D"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-youth/d1502760",
       "status": "VERIFIED",
       "stale": false,
@@ -602,7 +602,7 @@
         "FIT 2"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/pieauguso-hokeja-slidas/5455-19596-bauer-supreme-f40-s26-pieauguso-hokeja-slidas#/882-slidu_izmers-80/2230-platums-fit_2",
       "status": "VERIFIED",
       "stale": false,
@@ -618,7 +618,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -649,7 +649,7 @@
         "FIT 3"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-f40-senior/d1583973",
       "status": "VERIFIED",
       "stale": false,
@@ -761,7 +761,7 @@
           "size": "11.5"
         },
         {
-          "stock": 5,
+          "stock": 4,
           "size": "12",
           "fit": "FIT 2"
         },
@@ -776,7 +776,7 @@
           "size": "7.5"
         },
         {
-          "stock": 27,
+          "stock": 28,
           "fit": "FIT 3",
           "size": "8"
         },
@@ -829,7 +829,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/241-pusaudzu-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -844,7 +844,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -870,7 +870,7 @@
         "FIT 3"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-f40-intermediate/d1583974",
       "status": "VERIFIED",
       "stale": false,
@@ -912,7 +912,7 @@
           "size": "4"
         },
         {
-          "stock": 7,
+          "stock": 6,
           "fit": "FIT 2",
           "size": "4.5"
         },
@@ -937,7 +937,7 @@
           "size": "6.5"
         },
         {
-          "stock": 5,
+          "stock": 4,
           "fit": "FIT 3",
           "size": "4"
         },
@@ -978,7 +978,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/50-junioru-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -993,7 +993,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas/slidas-junioriem",
       "status": "NOT_TRACKED",
       "stale": false
@@ -1008,7 +1008,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-ekipejums/slidas/c8",
       "status": "NOT_FOUND",
       "stale": false
@@ -1027,7 +1027,7 @@
         "FIT 3"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/pieauguso-hokeja-slidas/4507-16860-bauer-supreme-m40-pieauguso-hokeja-slidas#/1872-slidu_izmers-75/2229-platums-fit_3",
       "status": "VERIFIED",
       "stale": false,
@@ -1043,7 +1043,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -1066,7 +1066,7 @@
         "FIT 1"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-senior/d1438036",
       "status": "VERIFIED",
       "stale": false,
@@ -1078,12 +1078,12 @@
           "size": "8"
         },
         {
-          "stock": 5,
+          "stock": 6,
           "fit": "FIT 1",
           "size": "8.5"
         },
         {
-          "stock": 3,
+          "stock": 2,
           "fit": "FIT 1",
           "size": "9"
         },
@@ -1113,7 +1113,7 @@
         "FIT 2"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/pusaudzu-hokeja-slidas/5674-20394-bauer-supreme-m40-s24-pusaudzu-hokeja-slidas#/102-slidu_izmers-60/2230-platums-fit_2",
       "status": "VERIFIED",
       "stale": false,
@@ -1129,7 +1129,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas",
       "status": "NOT_TRACKED",
       "stale": false
@@ -1152,7 +1152,7 @@
         "FIT 2"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-intermediate/d1438037",
       "status": "VERIFIED",
       "stale": false,
@@ -1205,7 +1205,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/50-junioru-hokeja-slidas",
       "status": "NOT_FOUND",
       "stale": false
@@ -1220,7 +1220,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas/slidas-junioriem",
       "status": "NOT_TRACKED",
       "stale": false
@@ -1240,7 +1240,7 @@
         "EE"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-junior/d1438038",
       "status": "VERIFIED",
       "stale": false,
@@ -1273,7 +1273,7 @@
         "D"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/bernu-hokeja-slidas/5729-20693-bauer-supreme-m40-s24-bernu-hokeja-slidas#/94-platums-d/3931-slidu_izmers-y_115",
       "status": "VERIFIED",
       "stale": false,
@@ -1289,7 +1289,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/slidas/hokeja-slidas/slidas-berniem",
       "status": "NOT_TRACKED",
       "stale": false
@@ -1312,7 +1312,7 @@
         "D"
       ],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-youth/d1438039",
       "status": "VERIFIED",
       "stale": false,
@@ -1355,7 +1355,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/pieauguso-kompozitu-hokeja-nujas/5726-20674-bauer-supreme-fuse-s26-senior-composite-hockey-stick#/27-virsma-grip/31-puse-kreisa_puse/43-liekums-p92/58-cietiba-65",
       "status": "VERIFIED",
       "stale": false,
@@ -1384,7 +1384,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/nujas/hokeja-nujas",
       "status": "NOT_TRACKED",
       "stale": false,
@@ -1402,7 +1402,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-senior/d1585348",
       "status": "VERIFIED",
       "stale": false,
@@ -1530,7 +1530,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/pusaudzu-kompozitu-hokeja-nujas/5710-20551-bauer-supreme-fuse-s26-pusaudzu-kompozita-hokeja-nuja#/27-virsma-grip/31-puse-kreisa_puse/43-liekums-p92/58-cietiba-65",
       "status": "VERIFIED",
       "stale": false,
@@ -1557,7 +1557,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/nujas/hokeja-nujas",
       "status": "NOT_TRACKED",
       "stale": false,
@@ -1575,7 +1575,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-intermediate/d1583953",
       "status": "VERIFIED",
       "stale": false,
@@ -1641,7 +1641,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/junioru-kompozitu-hokeja-nujas/5694-20455-bauer-supreme-fuse-s26-junioru-kompozita-hokeja-nuja#/27-virsma-grip/31-puse-kreisa_puse/43-liekums-p92/1064-cietiba-30",
       "status": "VERIFIED",
       "stale": false,
@@ -1667,7 +1667,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/nujas/hokeja-nujas",
       "status": "NOT_TRACKED",
       "stale": false,
@@ -1685,7 +1685,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-junior/d1583954",
       "status": "VERIFIED",
       "stale": false,
@@ -1788,7 +1788,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.hokejam.lv/lv/bernu-kompozitu-hokeja-nujas/5533-19891-bauer-supreme-fuse-s26-bernu-kompozita-hokeja-nuja#/27-virsma-grip/31-puse-kreisa_puse/934-liekums-p28/1788-cietiba-20",
       "status": "VERIFIED",
       "stale": false,
@@ -1814,7 +1814,7 @@
       "sizes": [],
       "fits": [],
       "stock": false,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://hokejapasaule.lv/lv_lv/nujas/hokeja-nujas",
       "status": "NOT_TRACKED",
       "stale": false,
@@ -1832,7 +1832,7 @@
       "sizes": [],
       "fits": [],
       "stock": true,
-      "checked": "2026-12-06",
+      "checked": "2026-12-07",
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-youth/d1583955",
       "status": "VERIFIED",
       "stale": false,
@@ -1973,6 +1973,10 @@
       [
         "2026-12-06",
         339.99
+      ],
+      [
+        "2026-12-07",
+        339.99
       ]
     ],
     "bauer-vapor-fly40|sp|Junior": [
@@ -2070,6 +2074,10 @@
       ],
       [
         "2026-12-06",
+        329.99
+      ],
+      [
+        "2026-12-07",
         329.99
       ]
     ],
@@ -2169,6 +2177,10 @@
       [
         "2026-12-06",
         143.99
+      ],
+      [
+        "2026-12-07",
+        143.99
       ]
     ],
     "bauer-supreme-m40|hj|Senior": [
@@ -2266,6 +2278,10 @@
       ],
       [
         "2026-12-06",
+        416.49
+      ],
+      [
+        "2026-12-07",
         416.49
       ]
     ],
@@ -2365,6 +2381,10 @@
       [
         "2026-12-06",
         322.99
+      ],
+      [
+        "2026-12-07",
+        322.99
       ]
     ],
     "bauer-supreme-m40|sp|Junior": [
@@ -2462,6 +2482,10 @@
       ],
       [
         "2026-12-06",
+        239.99
+      ],
+      [
+        "2026-12-07",
         239.99
       ]
     ],
@@ -2561,6 +2585,10 @@
       [
         "2026-12-06",
         114.74
+      ],
+      [
+        "2026-12-07",
+        114.74
       ]
     ],
     "bauer-supreme-m40|sp|Youth": [
@@ -2658,6 +2686,10 @@
       ],
       [
         "2026-12-06",
+        139.99
+      ],
+      [
+        "2026-12-07",
         139.99
       ]
     ],
@@ -2757,6 +2789,10 @@
       [
         "2026-12-06",
         288.99
+      ],
+      [
+        "2026-12-07",
+        288.99
       ]
     ],
     "bauer-supreme-fuse-s26|sp|Senior": [
@@ -2854,6 +2890,10 @@
       ],
       [
         "2026-12-06",
+        260.99
+      ],
+      [
+        "2026-12-07",
         260.99
       ]
     ],
@@ -2953,6 +2993,10 @@
       [
         "2026-12-06",
         246.49
+      ],
+      [
+        "2026-12-07",
+        246.49
       ]
     ],
     "bauer-supreme-fuse-s26|sp|Intermediate": [
@@ -3050,6 +3094,10 @@
       ],
       [
         "2026-12-06",
+        215.99
+      ],
+      [
+        "2026-12-07",
         215.99
       ]
     ],
@@ -3149,6 +3197,10 @@
       [
         "2026-12-06",
         195.49
+      ],
+      [
+        "2026-12-07",
+        195.49
       ]
     ],
     "bauer-supreme-fuse-s26|sp|Junior": [
@@ -3246,6 +3298,10 @@
       ],
       [
         "2026-12-06",
+        170.99
+      ],
+      [
+        "2026-12-07",
         170.99
       ]
     ],
@@ -3345,6 +3401,10 @@
       [
         "2026-12-06",
         157.24
+      ],
+      [
+        "2026-12-07",
+        157.24
       ]
     ],
     "bauer-supreme-fuse-s26|sp|Youth": [
@@ -3438,6 +3498,10 @@
       ],
       [
         "2026-12-06",
+        161.99
+      ],
+      [
+        "2026-12-07",
         161.99
       ]
     ],
@@ -3537,6 +3601,10 @@
       [
         "2026-12-06",
         464.99
+      ],
+      [
+        "2026-12-07",
+        464.99
       ]
     ],
     "bauer-vapor-fly40|sp|Intermediate": [
@@ -3634,6 +3702,10 @@
       ],
       [
         "2026-12-06",
+        395.99
+      ],
+      [
+        "2026-12-07",
         395.99
       ]
     ],
@@ -3733,6 +3805,10 @@
       [
         "2026-12-06",
         489.99
+      ],
+      [
+        "2026-12-07",
+        489.99
       ]
     ],
     "bauer-supreme-f40|sp|Intermediate": [
@@ -3830,6 +3906,10 @@
       ],
       [
         "2026-12-06",
+        399.99
+      ],
+      [
+        "2026-12-07",
         399.99
       ]
     ],
@@ -3929,6 +4009,10 @@
       [
         "2026-12-06",
         379.99
+      ],
+      [
+        "2026-12-07",
+        379.99
       ]
     ],
     "bauer-supreme-m40|sp|Intermediate": [
@@ -4027,6 +4111,10 @@
       [
         "2026-12-06",
         319.99
+      ],
+      [
+        "2026-12-07",
+        319.99
       ]
     ],
     "bauer-supreme-f40|hj|Senior": [
@@ -4113,6 +4201,10 @@
       [
         "2026-12-06",
         475.99
+      ],
+      [
+        "2026-12-07",
+        475.99
       ]
     ]
   },
@@ -4121,7 +4213,7 @@
       "url": "https://www.hokejam.lv/lv/48-pieauguso-hokeja-slidas",
       "status": 200,
       "bytes": 180421,
-      "seconds": 1.6,
+      "seconds": 0.9,
       "finalUrl": "https://www.hokejam.lv/lv/48-hokeja-slidas",
       "found": {
         "selectors": 24,
@@ -4155,7 +4247,7 @@
       "url": "https://www.hokejam.lv/lv/48-hokeja-slidas?page=4",
       "status": 200,
       "bytes": 179122,
-      "seconds": 1.4,
+      "seconds": 0.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4166,7 +4258,7 @@
       "url": "https://www.hokejam.lv/lv/48-hokeja-slidas?page=5",
       "status": 200,
       "bytes": 178317,
-      "seconds": 0.3,
+      "seconds": 1.2,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4177,7 +4269,7 @@
       "url": "https://www.hokejam.lv/lv/48-hokeja-slidas?page=6",
       "status": 200,
       "bytes": 177964,
-      "seconds": 0.3,
+      "seconds": 1.2,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4188,7 +4280,7 @@
       "url": "https://www.hokejam.lv/lv/48-hokeja-slidas?page=7",
       "status": 200,
       "bytes": 177259,
-      "seconds": 1.3,
+      "seconds": 0.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4231,7 +4323,7 @@
     {
       "url": "https://www.hokejam.lv/lv/50-junioru-hokeja-slidas",
       "status": 200,
-      "bytes": 193218,
+      "bytes": 193904,
       "seconds": 0.3,
       "found": {
         "selectors": 24,
@@ -4243,7 +4335,7 @@
       "url": "https://www.hokejam.lv/lv/50-junioru-hokeja-slidas?page=2",
       "status": 200,
       "bytes": 177556,
-      "seconds": 1.8,
+      "seconds": 0.3,
       "found": {
         "selectors": 20,
         "jsonld": 20,
@@ -4276,7 +4368,7 @@
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas",
       "status": 200,
       "bytes": 186373,
-      "seconds": 0.3,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4287,7 +4379,7 @@
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=2",
       "status": 200,
       "bytes": 186127,
-      "seconds": 0.3,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4297,7 +4389,7 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=3",
       "status": 200,
-      "bytes": 185896,
+      "bytes": 185901,
       "seconds": 0.3,
       "found": {
         "selectors": 24,
@@ -4308,8 +4400,8 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=4",
       "status": 200,
-      "bytes": 184834,
-      "seconds": 0.3,
+      "bytes": 184731,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4330,8 +4422,8 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=6",
       "status": 200,
-      "bytes": 184847,
-      "seconds": 0.3,
+      "bytes": 185094,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4352,8 +4444,8 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=8",
       "status": 200,
-      "bytes": 184715,
-      "seconds": 0.3,
+      "bytes": 184797,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4363,8 +4455,8 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=9",
       "status": 200,
-      "bytes": 184025,
-      "seconds": 0.3,
+      "bytes": 183765,
+      "seconds": 1.3,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4374,8 +4466,8 @@
     {
       "url": "https://www.hokejam.lv/lv/30-kompozitu-hokeja-nujas?page=10",
       "status": 200,
-      "bytes": 183591,
-      "seconds": 0.3,
+      "bytes": 183702,
+      "seconds": 1.2,
       "found": {
         "selectors": 24,
         "jsonld": 24,
@@ -4385,8 +4477,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer+fly40",
       "status": 200,
-      "bytes": 288577,
-      "seconds": 1.8,
+      "bytes": 288562,
+      "seconds": 1.4,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4396,8 +4488,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer%20fly40&page=2",
       "status": 200,
-      "bytes": 288285,
-      "seconds": 1.2,
+      "bytes": 288270,
+      "seconds": 0.6,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4407,8 +4499,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-senior/d1502757",
       "status": 200,
-      "bytes": 677047,
-      "seconds": 2.0,
+      "bytes": 678693,
+      "seconds": 1.5,
       "variants": {
         "sizes": [
           "7",
@@ -4445,8 +4537,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-intermediate/d1502758",
       "status": 200,
-      "bytes": 620460,
-      "seconds": 1.9,
+      "bytes": 619000,
+      "seconds": 1.2,
       "variants": {
         "sizes": [
           "5",
@@ -4497,8 +4589,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-junior/d1502759",
       "status": 200,
-      "bytes": 604712,
-      "seconds": 2.2,
+      "bytes": 606356,
+      "seconds": 1.2,
       "variants": {
         "sizes": [
           "1",
@@ -4529,8 +4621,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-vapor-fly40-youth/d1502760",
       "status": 200,
-      "bytes": 599394,
-      "seconds": 1.9,
+      "bytes": 601039,
+      "seconds": 1.3,
       "variants": {
         "sizes": [
           "Yth 8",
@@ -4565,7 +4657,7 @@
       "url": "https://www.hokejam.lv/lv/pieauguso-hokeja-slidas/5455-19596-bauer-supreme-f40-s26-pieauguso-hokeja-slidas#/882-slidu_izmers-80/2230-platums-fit_2",
       "status": 200,
       "bytes": 175241,
-      "seconds": 0.3,
+      "seconds": 0.8,
       "variants": {
         "sizes": [
           "8"
@@ -4583,8 +4675,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer+f40",
       "status": 200,
-      "bytes": 283207,
-      "seconds": 1.3,
+      "bytes": 283192,
+      "seconds": 0.7,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4594,8 +4686,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer%20f40&page=2",
       "status": 200,
-      "bytes": 276885,
-      "seconds": 1.1,
+      "bytes": 276870,
+      "seconds": 0.7,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4605,8 +4697,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-f40-senior/d1583973",
       "status": 200,
-      "bytes": 681185,
-      "seconds": 2.1,
+      "bytes": 682830,
+      "seconds": 1.6,
       "variants": {
         "sizes": [
           "7",
@@ -4643,8 +4735,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-f40-intermediate/d1583974",
       "status": 200,
-      "bytes": 634673,
-      "seconds": 2.0,
+      "bytes": 636318,
+      "seconds": 1.3,
       "variants": {
         "sizes": [
           "4",
@@ -4677,7 +4769,7 @@
       "url": "https://www.hokejam.lv/lv/pieauguso-hokeja-slidas/4507-16860-bauer-supreme-m40-pieauguso-hokeja-slidas#/1872-slidu_izmers-75/2229-platums-fit_3",
       "status": 200,
       "bytes": 160982,
-      "seconds": 0.8,
+      "seconds": 0.3,
       "variants": {
         "sizes": [
           "7.5"
@@ -4695,8 +4787,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer+m40",
       "status": 200,
-      "bytes": 255768,
-      "seconds": 1.2,
+      "bytes": 255753,
+      "seconds": 0.6,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4706,8 +4798,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-senior/d1438036",
       "status": 200,
-      "bytes": 563845,
-      "seconds": 1.5,
+      "bytes": 565478,
+      "seconds": 0.8,
       "variants": {
         "sizes": [
           "8",
@@ -4755,8 +4847,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-intermediate/d1438037",
       "status": 200,
-      "bytes": 564936,
-      "seconds": 1.5,
+      "bytes": 566581,
+      "seconds": 0.8,
       "variants": {
         "sizes": [
           "5",
@@ -4785,8 +4877,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-junior/d1438038",
       "status": 200,
-      "bytes": 550078,
-      "seconds": 1.4,
+      "bytes": 550063,
+      "seconds": 0.7,
       "variants": {
         "sizes": [
           "3"
@@ -4813,7 +4905,7 @@
       "url": "https://www.hokejam.lv/lv/bernu-hokeja-slidas/5729-20693-bauer-supreme-m40-s24-bernu-hokeja-slidas#/94-platums-d/3931-slidu_izmers-y_115",
       "status": 200,
       "bytes": 177808,
-      "seconds": 0.8,
+      "seconds": 0.3,
       "variants": {
         "sizes": [
           "Yth 11.5",
@@ -4832,8 +4924,8 @@
     {
       "url": "https://www.sportega.lv/hokeja-slidas-bauer-supreme-m40-youth/d1438039",
       "status": 200,
-      "bytes": 559519,
-      "seconds": 1.5,
+      "bytes": 561164,
+      "seconds": 0.8,
       "variants": {
         "sizes": [
           "Yth 8",
@@ -4862,7 +4954,7 @@
     {
       "url": "https://www.hokejam.lv/lv/pieauguso-kompozitu-hokeja-nujas/5726-20674-bauer-supreme-fuse-s26-senior-composite-hockey-stick#/27-virsma-grip/31-puse-kreisa_puse/43-liekums-p92/58-cietiba-65",
       "status": 200,
-      "bytes": 163764,
+      "bytes": 163083,
       "seconds": 0.3,
       "variants": {
         "sizes": [],
@@ -4924,8 +5016,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer+supreme+fuse",
       "status": 200,
-      "bytes": 298489,
-      "seconds": 1.4,
+      "bytes": 298474,
+      "seconds": 0.9,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4935,8 +5027,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer%20supreme%20fuse&page=2",
       "status": 200,
-      "bytes": 299096,
-      "seconds": 1.2,
+      "bytes": 299081,
+      "seconds": 0.7,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4946,8 +5038,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer%20supreme%20fuse&page=3",
       "status": 200,
-      "bytes": 299506,
-      "seconds": 1.2,
+      "bytes": 299491,
+      "seconds": 0.6,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4957,8 +5049,8 @@
     {
       "url": "https://www.sportega.lv/search?q=bauer%20supreme%20fuse&page=4",
       "status": 200,
-      "bytes": 294691,
-      "seconds": 1.2,
+      "bytes": 294676,
+      "seconds": 0.6,
       "found": {
         "selectors": 5,
         "jsonld": 0,
@@ -4968,8 +5060,8 @@
     {
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-senior/d1585348",
       "status": 200,
-      "bytes": 618223,
-      "seconds": 1.7,
+      "bytes": 618244,
+      "seconds": 1.1,
       "variants": {
         "sizes": [],
         "fits": [],
@@ -5059,8 +5151,8 @@
     {
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-intermediate/d1583953",
       "status": 200,
-      "bytes": 599037,
-      "seconds": 1.8,
+      "bytes": 599059,
+      "seconds": 1.5,
       "variants": {
         "sizes": [],
         "fits": [],
@@ -5091,7 +5183,7 @@
       "url": "https://www.hokejam.lv/lv/junioru-kompozitu-hokeja-nujas/5694-20455-bauer-supreme-fuse-s26-junioru-kompozita-hokeja-nuja#/27-virsma-grip/31-puse-kreisa_puse/43-liekums-p92/1064-cietiba-30",
       "status": 200,
       "bytes": 162368,
-      "seconds": 0.8,
+      "seconds": 0.3,
       "variants": {
         "sizes": [],
         "fits": [],
@@ -5146,8 +5238,8 @@
     {
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-junior/d1583954",
       "status": 200,
-      "bytes": 633326,
-      "seconds": 1.8,
+      "bytes": 633347,
+      "seconds": 1.3,
       "variants": {
         "sizes": [],
         "fits": [],
@@ -5178,8 +5270,8 @@
     {
       "url": "https://www.hokejam.lv/lv/bernu-kompozitu-hokeja-nujas/5533-19891-bauer-supreme-fuse-s26-bernu-kompozita-hokeja-nuja#/27-virsma-grip/31-puse-kreisa_puse/934-liekums-p28/1788-cietiba-20",
       "status": 200,
-      "bytes": 155778,
-      "seconds": 0.8,
+      "bytes": 156459,
+      "seconds": 0.3,
       "variants": {
         "sizes": [],
         "fits": [],
@@ -5234,8 +5326,8 @@
     {
       "url": "https://www.sportega.lv/kompozitmateriala-hokeja-nuja-bauer-supreme-fuse-youth/d1583955",
       "status": 200,
-      "bytes": 589152,
-      "seconds": 1.8,
+      "bytes": 590833,
+      "seconds": 1.2,
       "variants": {
         "sizes": [],
         "fits": [],
